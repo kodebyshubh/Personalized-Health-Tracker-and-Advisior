@@ -69,7 +69,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Ayush-upadhyay1605/Personalized-Health-Tracker-and-Advisior.git
+   git clone https://github.com/kodebyshubh/Personalized-Health-Tracker-and-Advisior
    cd Personalized-Health-Tracker-and-Advisior
    ```
 
@@ -176,10 +176,10 @@ We welcome contributions! Please follow these steps:
 
 ## 📞 Contact & Support
 
-- **Developer**: Ayush Upadhyay
-- **Email**: work.uayush16@gmail.com
-- **GitHub**: [@Ayush-upadhyay1605](https://github.com/Ayush-upadhyay1605)
-- **Project Link**: [HealthHub Repository](https://github.com/Ayush-upadhyay1605/Personalized-Health-Tracker-and-Advisior)
+- **Developer**: Shubh Bohra
+- **Email**: shubhbohra44@gmail.com
+- **GitHub**: [@kodebyshubh](https://github.com/kodebyshubh)
+- **Project Link**: [HealthHub Repository](https://github.com/kodebyshubh/Personalized-Health-Tracker-and-Advisior)
 
 ## 🙏 Acknowledgments
 
